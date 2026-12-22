@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T16:22:55.600Z",
+  "generatedAt": "2026-12-22T14:41:07.849Z",
   "source": "socrata",
   "games": {
     "powerball": {
-      "draws": 2040,
-      "latestDraw": "2026-12-19"
+      "draws": 2041,
+      "latestDraw": "2026-12-21"
     },
     "megamillions": {
       "draws": 2567,
