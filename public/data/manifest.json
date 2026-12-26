@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:22:16.605Z",
+  "generatedAt": "2026-12-26T13:51:01.878Z",
   "source": "socrata",
   "games": {
     "powerball": {
@@ -7,8 +7,8 @@
       "latestDraw": "2026-12-23"
     },
     "megamillions": {
-      "draws": 2568,
-      "latestDraw": "2026-12-22"
+      "draws": 2569,
+      "latestDraw": "2026-12-25"
     }
   }
 }
